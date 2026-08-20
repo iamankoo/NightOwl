@@ -1,0 +1,42 @@
+# Optional, reproducible local MySQL setup. NightOwl's primary supported
+# database is MySQL; if you already have a MySQL server running locally
+# (as is the case in the reference dev environment - a native MySQL80
+# install on port 3306), you don't need this service at all - just point
+# DATABASE_URL in backend/.env at your existing instance and a dedicated
+# `nightowl` database/user on it. Use this only if you'd rather run MySQL
+# in a container.
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: nightowl-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-nightowl}
+      MYSQL_USER: ${MYSQL_USER:-nightowl}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-nightowl}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-nightowl_root}
+    ports:
+      # Host port 3308 (not the MySQL default 3306) to avoid colliding
+      # with a local MySQL install or any other MySQL container already
+      # using 3306/3307 on this machine.
+      - "3308:3306"
+    volumes:
+      - nightowl_mysql_data:/var/lib/mysql
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-h",
+          "localhost",
+          "-u",
+          "root",
+          "-p${MYSQL_ROOT_PASSWORD:-nightowl_root}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  nightowl_mysql_data:

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Verify your email</title></head>
+<body>
+<h1>Verify your email</h1>
+<p>We sent a one-time password to your email address. Enter the verification code below to continue your application.</p>
+<form>
+  <input type="text" name="code" />
+  <button type="button" id="verify-btn">Continue</button>
+</form>
+<script>
+document.getElementById('verify-btn').addEventListener('click', function () {
+  document.body.innerHTML = '<h1>Verified</h1><p>Thanks - your email has been verified. Your application is now complete.</p>';
+});
+</script>
+</body>
+</html>

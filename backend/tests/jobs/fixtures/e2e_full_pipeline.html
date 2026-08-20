@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head><title>Apply - Nova Systems</title></head>
+<body>
+<div id="gate">
+  <h1>Verify your email</h1>
+  <p>Please check your email for a verification code before continuing your application.</p>
+  <input type="text" id="gate-code" name="code" />
+  <button type="button" id="gate-continue">Continue</button>
+</div>
+<script>
+document.getElementById('gate-continue').addEventListener('click', function () {
+  document.title = 'Apply - Nova Systems';
+  document.body.innerHTML = `
+    <script type="application/ld+json">
+    { "@context": "https://schema.org/", "@type": "JobPosting", "title": "Backend Engineer",
+      "description": "Nova Systems is hiring a Backend Engineer to build APIs using Python and FastAPI.",
+      "hiringOrganization": { "@type": "Organization", "name": "Nova Systems" },
+      "employmentType": "FULL_TIME" }
+    <\/script>
+    <h1>Apply for Backend Engineer</h1>
+    <form id="application-form" action="e2e_full_pipeline_confirmation.html" method="get">
+      <label for="first_name">First Name</label>
+      <input type="text" id="first_name" name="first_name" required>
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <fieldset>
+        <legend>Availability</legend>
+        <label for="start_date">Expected Start Date</label>
+        <input type="date" id="start_date" name="start_date">
+      </fieldset>
+
+      <fieldset>
+        <legend>Relocation</legend>
+        <label><input type="checkbox" id="relocate_checkbox" name="relocate"> Are you willing to relocate?</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Work authorization</legend>
+        <label><input type="radio" name="work_auth_radio" value="Yes"> Yes</label>
+        <label><input type="radio" name="work_auth_radio" value="No"> No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Country</legend>
+        <label for="country_select">Country</label>
+        <select id="country_select" name="country_select">
+          <option value="">Select...</option>
+          <option value="United States">United States</option>
+          <option value="India">India</option>
+          <option value="United Kingdom">United Kingdom</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>City (autocomplete)</legend>
+        <label for="city_autocomplete">City</label>
+        <input type="text" id="city_autocomplete" name="city_autocomplete" aria-autocomplete="list"
+               aria-controls="city_suggestions" oninput="filterCitySuggestions()">
+        <ul id="city_suggestions" role="listbox" style="display:none;"></ul>
+      </fieldset>
+
+      <label for="resume_upload">Resume/CV</label>
+      <input type="file" id="resume_upload" name="resume_upload" accept=".pdf,.doc,.docx">
+
+      <label><input type="checkbox" id="certify_checkbox" name="certify"> I certify that the information provided is accurate.</label>
+
+      <button type="submit" id="submit_btn">Submit Application</button>
+    </form>
+  `;
+});
+
+// Defined here (the OUTER, always-executing script), not inside the
+// innerHTML-injected string above - a <script> tag assigned via
+// .innerHTML is never executed by the browser, so filterCitySuggestions
+// must be a real top-level function for the injected form's
+// oninput="filterCitySuggestions()" handler to find it.
+const cities = ["New York", "New Delhi", "London", "Newark"];
+function filterCitySuggestions() {
+    const input = document.getElementById('city_autocomplete');
+    const list = document.getElementById('city_suggestions');
+    const query = input.value.trim().toLowerCase();
+    list.innerHTML = '';
+    if (!query) { list.style.display = 'none'; return; }
+    const matches = cities.filter(c => c.toLowerCase().startsWith(query));
+    matches.forEach(city => {
+        const li = document.createElement('li');
+        li.setAttribute('role', 'option');
+        li.textContent = city;
+        li.onclick = () => { input.value = city; list.style.display = 'none'; };
+        list.appendChild(li);
+    });
+    list.style.display = matches.length ? 'block' : 'none';
+}
+</script>
+</body>
+</html>

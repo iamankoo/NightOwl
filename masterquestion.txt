@@ -1,0 +1,1031 @@
+MASTER JOB APPLICATION QUESTION BANK
+====================================
+
+Comprehensive question bank for job, internship, campus placement, fresher, experienced, SDE, AI/ML, data, startup, product and MNC applications.
+
+Note: Some questions overlap or are intentionally repeated because real application forms often ask the same information in different wording.
+
+=======================
+1. Personal Information
+=======================
+1. What is your full name?
+2. First name?
+3. Middle name?
+4. Last name?
+5. Preferred name?
+6. What is your email address?
+7. What is your phone number?
+8. What is your current location?
+9. What is your permanent address?
+10. City?
+11. State?
+12. Country?
+13. PIN/ZIP code?
+14. Date of birth?
+15. Age?
+16. Gender?
+17. Pronouns?
+18. Nationality?
+19. Citizenship?
+20. Do you have a valid government ID?
+21. LinkedIn profile?
+22. GitHub profile?
+23. Portfolio website?
+24. Personal website?
+25. Kaggle profile?
+26. LeetCode profile?
+27. CodeChef profile?
+28. HackerRank profile?
+29. Other professional/social profile?
+
+==============
+2. Resume / CV
+==============
+30. Upload your resume/CV.
+31. Upload your latest resume.
+32. Do you have a cover letter?
+33. Upload cover letter.
+34. Upload portfolio.
+35. Upload transcript.
+36. Upload certificates.
+37. Upload additional documents.
+38. Do you have a personal website?
+39. Provide portfolio URL.
+40. Provide GitHub URL.
+41. Provide LinkedIn URL.
+
+============
+3. Education
+============
+42. What is your highest level of education?
+43. What degree are you pursuing?
+44. What degree have you completed?
+45. What is your university?
+46. What is your college?
+47. What is your institution?
+48. What is your major?
+49. What is your specialization?
+50. What is your branch?
+51. What is your field of study?
+52. When did you start your degree?
+53. When will you graduate?
+54. What is your expected graduation date?
+55. What is your graduation date?
+56. What is your current semester?
+57. What is your current year?
+58. What is your CGPA/CPI?
+59. What is your percentage?
+60. What is your GPA?
+61. What is your GPA scale?
+62. What is your rank?
+63. Are you currently enrolled?
+64. Are you pursuing a full-time degree?
+65. Are you pursuing a part-time degree?
+66. Have you completed your degree?
+67. Do you have any backlogs?
+68. Do you currently have any active backlogs?
+69. Have you ever had any backlogs?
+70. How many backlogs have you had?
+71. Have you cleared all your backlogs?
+72. Do you have any academic gaps?
+73. Have you taken a gap year?
+74. Explain your academic gap.
+75. Have you changed your major?
+76. Have you changed your college/university?
+77. Have you repeated a year?
+78. Have you discontinued any degree?
+79. Are you pursuing another degree simultaneously?
+80. What is your Class 10 percentage?
+81. What is your Class 10 CGPA?
+82. What is your Class 12 percentage?
+83. What is your Class 12 CGPA?
+84. What board did you study under?
+85. Which school did you attend?
+86. What year did you complete Class 10?
+87. What year did you complete Class 12?
+88. Did you take PCM/PCB/Commerce/Arts?
+89. What was your Class 12 stream?
+
+====================================================
+4. Academic Eligibility / Campus Placement Questions
+====================================================
+90. Are you currently a student?
+91. Which year are you currently in?
+92. Are you a final-year student?
+93. Are you graduating in 2026/2027/etc.?
+94. Are you eligible for campus placement?
+95. Are you eligible for this position?
+96. Does your degree match the eligibility criteria?
+97. Does your branch meet the eligibility criteria?
+98. Does your CGPA meet the minimum requirement?
+99. Does your Class 10 percentage meet the requirement?
+100. Does your Class 12 percentage meet the requirement?
+101. Do you have any active backlogs?
+102. Have you completed all required subjects?
+103. Are you willing to provide academic documents?
+104. Are you willing to undergo a background verification?
+105. Are you eligible for a full-time position after graduation?
+
+==================
+5. Work Experience
+==================
+106. Do you have previous work experience?
+107. How many years of professional experience do you have?
+108. How many months of experience do you have?
+109. What is your current company?
+110. What is your current job title?
+111. What was your previous company?
+112. What was your previous job title?
+113. What were your responsibilities?
+114. What were your key achievements?
+115. What was your employment start date?
+116. What was your employment end date?
+117. Are you currently employed?
+118. Why are you leaving your current company?
+119. Why did you leave your previous company?
+120. Why did you change jobs?
+121. Explain your employment gap.
+122. Have you worked full-time?
+123. Have you worked part-time?
+124. Have you worked remotely?
+125. Have you worked in a hybrid environment?
+126. Have you worked internationally?
+127. Have you worked with multinational teams?
+128. Have you managed a team?
+129. How many people have you managed?
+130. What was your biggest professional achievement?
+
+=======================
+6. Internship Questions
+=======================
+131. Have you completed an internship?
+132. How many internships have you completed?
+133. Where did you intern?
+134. What was your internship role?
+135. What was your internship duration?
+136. Was the internship paid?
+137. What was your stipend?
+138. What technologies did you use?
+139. What did you build?
+140. What were your responsibilities?
+141. What did you learn?
+142. What was your biggest achievement?
+143. What was your biggest challenge?
+144. Did you work independently?
+145. Did you work in a team?
+146. Did you receive a PPO?
+147. Why did your internship end?
+148. Can we contact your internship supervisor?
+149. Do you have internship experience relevant to this role?
+
+===================
+7. Technical Skills
+===================
+150. What are your technical skills?
+151. What programming languages do you know?
+152. What is your strongest programming language?
+153. Rate yourself in Python.
+154. Rate yourself in Java.
+155. Rate yourself in C++.
+156. Rate yourself in JavaScript.
+157. Rate yourself in TypeScript.
+158. What frontend technologies do you know?
+159. What backend technologies do you know?
+160. What databases do you know?
+161. What cloud technologies do you know?
+162. What AI/ML technologies do you know?
+163. What DevOps technologies do you know?
+164. What frameworks do you know?
+165. What APIs have you worked with?
+166. What development tools do you use?
+167. What version-control systems do you know?
+168. Do you use Git?
+169. Do you have experience with Docker?
+170. Do you have experience with Kubernetes?
+171. Do you have experience with AWS/Azure/GCP?
+172. Do you have experience with CI/CD?
+173. Do you have experience with REST APIs?
+174. Do you have experience with GraphQL?
+175. Do you have experience with microservices?
+
+===========================
+8. AI / ML / Data Questions
+===========================
+176. Do you have experience with machine learning?
+177. Do you have experience with deep learning?
+178. Do you have experience with NLP?
+179. Do you have experience with computer vision?
+180. Do you have experience with generative AI?
+181. Do you have experience with LLMs?
+182. Which LLMs have you worked with?
+183. Have you used OpenAI APIs?
+184. Have you used Gemini?
+185. Have you used Claude?
+186. Have you used Groq?
+187. Have you used Ollama?
+188. Have you built AI agents?
+189. Have you built RAG systems?
+190. Have you worked with vector databases?
+191. Which embedding models have you used?
+192. Which vector databases have you used?
+193. Have you implemented tool calling?
+194. Have you worked with MCP?
+195. Have you built autonomous agents?
+196. Have you worked with LangChain?
+197. Have you worked with LangGraph?
+198. Have you worked with Hugging Face?
+199. Have you trained an ML model?
+200. Have you fine-tuned an LLM?
+201. Have you deployed an AI model?
+202. Describe your most important AI project?
+203. What problem did your AI project solve?
+204. Why did you choose that model?
+205. What dataset did you use?
+206. How did you evaluate the model?
+207. What was your model's accuracy/performance?
+208. What were the limitations?
+209. How would you improve it?
+
+====================
+9. Project Questions
+====================
+210. Do you have any projects?
+211. How many projects have you built?
+212. What is your best project?
+213. Describe your most significant project.
+214. What problem does your project solve?
+215. Why did you build it?
+216. Was it an individual project?
+217. Was it a team project?
+218. How many people were on the team?
+219. What was your role?
+220. What technologies did you use?
+221. Why did you choose those technologies?
+222. What was the architecture?
+223. What database did you use?
+224. What APIs did you use?
+225. Did you deploy it?
+226. Where is it deployed?
+227. Do you have a GitHub repository?
+228. Is the project open source?
+229. How many users does it have?
+230. What challenges did you face?
+231. What was the hardest part?
+232. What did you learn?
+233. What would you change?
+234. What would you build next?
+235. How would you scale it?
+236. How did you test it?
+237. How did you handle security?
+238. How did you handle authentication?
+239. How did you handle errors?
+240. What makes your project different?
+241. What part of the project did you personally build?
+
+===================================
+10. Coding / DSA Questions in Forms
+===================================
+242. What is your DSA proficiency?
+243. How comfortable are you with algorithms?
+244. How comfortable are you with data structures?
+245. How many coding problems have you solved?
+246. What coding platforms do you use?
+247. What is your LeetCode rating?
+248. What is your CodeChef rating?
+249. What is your Codeforces rating?
+250. What is your HackerRank score?
+251. Which DSA topics are you comfortable with?
+252. Arrays?
+253. Strings?
+254. Linked lists?
+255. Stacks?
+256. Queues?
+257. Trees?
+258. Graphs?
+259. Dynamic programming?
+260. Recursion?
+261. Backtracking?
+262. Greedy algorithms?
+263. Sorting?
+264. Searching?
+265. Hashing?
+
+============================
+11. Job Preference Questions
+============================
+266. Which position are you applying for?
+267. Why are you applying for this position?
+268. Which department do you prefer?
+269. What type of role are you looking for?
+270. Full-time or internship?
+271. Are you looking for a permanent position?
+272. Are you available for a full-time role?
+273. Are you looking for remote work?
+274. Are you willing to work from office?
+275. Are you willing to work hybrid?
+276. Are you willing to relocate?
+277. Which locations are you willing to work from?
+278. What is your preferred location?
+279. Are you willing to travel?
+280. Are you willing to work internationally?
+281. Are you willing to work night shifts?
+282. Are you comfortable working weekends?
+283. Are you comfortable with flexible working hours?
+284. Are you comfortable with rotational shifts?
+285. Are you willing to work overtime when required?
+
+================
+12. Availability
+================
+286. When can you start?
+287. What is your earliest joining date?
+288. Are you immediately available?
+289. What is your notice period?
+290. Do you have any commitments that affect your joining date?
+291. How long can you commit to this internship?
+292. Are you available for the entire internship duration?
+293. Can you work full-time during the internship?
+294. Can you attend interviews during working hours?
+295. Are you available for an assessment?
+296. Are you available for an interview on short notice?
+
+==============
+13. Relocation
+==============
+297. Are you willing to relocate?
+298. Are you willing to relocate to Bengaluru?
+299. Are you willing to relocate to Hyderabad?
+300. Are you willing to relocate to Pune?
+301. Are you willing to relocate to Gurugram?
+302. Are you willing to relocate to Noida?
+303. Are you willing to relocate to Mumbai?
+304. Are you willing to relocate to Chennai?
+305. Are you willing to relocate internationally?
+306. Will you require relocation assistance?
+307. Are you comfortable working from the company's office?
+308. Are you comfortable working 5 days a week from office?
+
+=============================
+14. Work Authorization / Visa
+=============================
+309. Are you legally authorized to work in this country?
+310. Do you require sponsorship?
+311. Will you now or in the future require visa sponsorship?
+312. Do you have a valid work permit?
+313. Do you have citizenship in the country?
+314. Do you have permanent residency?
+315. What is your visa status?
+316. What type of visa do you hold?
+317. When does your visa expire?
+318. Are there restrictions on your employment?
+319. Can you provide proof of work authorization?
+
+=========================
+15. Salary / Compensation
+=========================
+320. What are your salary expectations?
+321. What is your expected CTC?
+322. What is your expected annual salary?
+323. What is your expected monthly salary?
+324. What is your current CTC?
+325. What is your current fixed compensation?
+326. What is your variable compensation?
+327. What is your current stipend?
+328. What stipend do you expect?
+329. Are you flexible regarding compensation?
+330. What is your minimum expected salary?
+331. What is your expected salary range?
+332. Are you willing to negotiate?
+333. Do you have any competing offers?
+334. What is the compensation of your competing offer?
+335. Are you expecting a joining bonus?
+
+=====================
+16. Why This Company?
+=====================
+336. Why do you want to work for us?
+337. Why do you want to join our company?
+338. Why this company?
+339. Why are you interested in this role?
+340. Why are you interested in this internship?
+341. What attracted you to our company?
+342. What do you know about our company?
+343. What do you know about our products?
+344. Which of our products interests you most?
+345. Which company value resonates with you?
+346. Why do you think you are a good fit?
+347. What can you contribute to our company?
+348. How can you add value?
+349. Why should we hire you?
+350. Why should we select you over other candidates?
+351. What makes you different from other applicants?
+352. What excites you about this opportunity?
+353. Why do you want to work in our industry?
+
+==================
+17. Why This Role?
+==================
+354. Why did you apply for this position?
+355. Why are you interested in this role?
+356. How does this role fit your career goals?
+357. Why did you choose this career?
+358. Why software engineering?
+359. Why data science?
+360. Why AI/ML?
+361. Why product development?
+362. Why consulting?
+363. Why finance?
+364. What interests you about this job description?
+365. Which responsibility interests you most?
+366. Which skill makes you suitable for this role?
+367. Which requirement do you satisfy particularly well?
+368. Which requirement are you currently developing?
+
+============================
+18. Company Values / Culture
+============================
+369. Which company value best represents you?
+370. Which company value do you identify with?
+371. How do you demonstrate ownership?
+372. How do you demonstrate leadership?
+373. How do you handle ambiguity?
+374. How do you handle failure?
+375. How do you handle pressure?
+376. How do you deal with uncertainty?
+377. How do you prioritize?
+378. How do you make decisions?
+379. How do you handle disagreements?
+380. How do you receive feedback?
+381. How do you give feedback?
+382. What type of work environment do you prefer?
+383. What kind of manager do you work best with?
+384. What motivates you?
+385. What does success mean to you?
+
+=====================================
+19. Behavioral / Competency Questions
+=====================================
+386. Tell us about a time you worked in a team.
+387. Tell us about a challenging situation.
+388. Tell us about a time you solved a difficult problem.
+389. Tell us about a time you made a mistake.
+390. Tell us about a failure.
+391. What did you learn from that failure?
+392. Tell us about a time you showed leadership.
+393. Tell us about a time you took initiative.
+394. Tell us about a time you went beyond expectations.
+395. Tell us about a time you disagreed with someone.
+396. Tell us about a conflict you resolved.
+397. Tell us about a difficult teammate.
+398. Tell us about a time you received negative feedback.
+399. Tell us about a time you had to meet a tight deadline.
+400. Tell us about a time you had multiple priorities.
+401. Tell us about a time you had incomplete information.
+402. Tell us about a time you adapted to change.
+403. Tell us about a time you learned something quickly.
+404. Tell us about a time you convinced someone.
+405. Tell us about a time you made a difficult decision.
+
+==============
+20. Leadership
+==============
+406. Have you held a leadership position?
+407. Have you led a team?
+408. How many people have you led?
+409. What was your leadership role?
+410. What was your biggest leadership challenge?
+411. How do you motivate teammates?
+412. How do you delegate work?
+413. How do you handle a non-performing team member?
+414. How do you resolve team conflicts?
+415. Describe your leadership style?
+416. What is your biggest leadership achievement?
+
+============
+21. Teamwork
+============
+417. Do you prefer working alone or in a team?
+418. Describe your teamwork experience.
+419. How do you handle disagreements with teammates?
+420. What role do you normally play in a team?
+421. How do you communicate with teammates?
+422. How do you handle a teammate who disagrees with you?
+423. What would you do if a teammate was not contributing?
+424. Tell us about your best team experience.
+
+=============
+22. Strengths
+=============
+425. What are your strengths?
+426. What is your greatest strength?
+427. What technical strength do you have?
+428. What interpersonal strength do you have?
+429. What makes you unique?
+430. What are you particularly good at?
+431. What would your teammates say is your biggest strength?
+432. What would your professor say is your biggest strength?
+
+==============
+23. Weaknesses
+==============
+433. What is your biggest weakness?
+434. What skill are you trying to improve?
+435. What is something you struggle with?
+436. What feedback have you received about yourself?
+437. What is one area where you need improvement?
+438. What have you done to overcome your weakness?
+
+================
+24. Career Goals
+================
+439. Where do you see yourself in 1 year?
+440. Where do you see yourself in 3 years?
+441. Where do you see yourself in 5 years?
+442. What are your long-term career goals?
+443. What are your short-term goals?
+444. What type of career do you want?
+445. What skills do you want to develop?
+446. What position do you eventually want?
+447. Do you plan to pursue higher education?
+448. Do you plan to pursue an MBA?
+449. Do you plan to pursue an MS?
+450. Do you plan to pursue a PhD?
+451. Are you planning to switch careers?
+
+====================
+25. Higher Education
+====================
+452. Are you planning to pursue further studies?
+453. Have you applied for higher studies?
+454. Do you plan to pursue an MBA?
+455. Do you plan to pursue an MS?
+456. Do you plan to study abroad?
+457. Will higher education affect your availability?
+458. Are you preparing for competitive exams?
+459. Are you preparing for GATE/GMAT/GRE/etc.?
+
+==================
+26. Certifications
+==================
+460. Do you have professional certifications?
+461. Which certifications do you have?
+462. Who issued the certification?
+463. When did you obtain it?
+464. When does it expire?
+465. What did you learn from the certification?
+466. Do you have cloud certifications?
+467. Do you have AI/ML certifications?
+468. Do you have cybersecurity certifications?
+469. Do you have programming certifications?
+
+================
+27. Achievements
+================
+470. What are your biggest achievements?
+471. What is your greatest academic achievement?
+472. What is your greatest technical achievement?
+473. What is your greatest professional achievement?
+474. Have you won any hackathons?
+475. Have you participated in hackathons?
+476. Have you won coding competitions?
+477. Have you participated in coding competitions?
+478. Have you published research?
+479. Have you contributed to open source?
+480. Have you received scholarships?
+481. Have you received awards?
+482. Have you held leadership positions?
+483. Have you organized events?
+
+==============================
+28. Extracurricular Activities
+==============================
+484. What are your extracurricular activities?
+485. What are your hobbies?
+486. What do you do outside academics?
+487. Do you participate in sports?
+488. Do you participate in clubs?
+489. Are you involved in student organizations?
+490. Have you organized college events?
+491. Have you volunteered?
+492. Do you participate in competitions?
+493. What do you do in your free time?
+
+===============
+29. Open Source
+===============
+494. Have you contributed to open source?
+495. What open-source projects have you contributed to?
+496. Provide your GitHub profile.
+497. How many repositories do you have?
+498. What is your most important repository?
+499. How many pull requests have you made?
+500. Have your contributions been merged?
+501. Have you maintained an open-source project?
+
+============
+30. Research
+============
+502. Have you conducted research?
+503. Have you published a research paper?
+504. What was your research topic?
+505. Where was it published?
+506. What was your contribution?
+507. Have you worked with a professor?
+508. Have you participated in research projects?
+509. Do you have research experience relevant to this position?
+
+================
+31. Publications
+================
+510. Do you have publications?
+511. Have you published papers?
+512. Have you written technical articles?
+513. Do you maintain a technical blog?
+514. Have you written documentation?
+515. Have you spoken at conferences?
+
+=====================================
+32. Diversity / Demographic Questions
+=====================================
+516. Gender?
+517. Race/ethnicity?
+518. Veteran status?
+519. Disability status?
+520. Hispanic/Latino status?
+521. Sexual orientation?
+522. Pronouns?
+523. Do you identify as a person with a disability?
+524. Category?
+525. General/OBC/SC/ST/EWS?
+526. PwD status?
+527. PwD percentage?
+528. Do you require accommodations?
+529. Are you a veteran/ex-serviceman?
+530. Are you a person with benchmark disability?
+
+===========================
+33. Background Verification
+===========================
+531. Are you willing to undergo background verification?
+532. Can we verify your education?
+533. Can we verify your employment history?
+534. Can we contact your previous employers?
+535. Can we contact your references?
+536. Can you provide educational documents?
+537. Can you provide employment documents?
+538. Have you ever been terminated?
+539. Have you ever resigned under disciplinary circumstances?
+540. Have you provided accurate information in this application?
+
+======================
+34. Legal / Compliance
+======================
+541. Are you legally eligible to work?
+542. Do you require sponsorship?
+543. Are you subject to any employment restrictions?
+544. Are you bound by a non-compete agreement?
+545. Are you bound by a confidentiality agreement?
+546. Are you under any contractual obligations?
+547. Are you willing to sign an NDA?
+548. Are you willing to comply with company policies?
+549. Are you willing to undergo background checks?
+550. Have you ever been convicted of an offense? (where legally permitted)
+
+========================
+35. Conflict of Interest
+========================
+551. Do you have relatives working at the company?
+552. Do you know anyone currently working at the company?
+553. Have you previously worked for this company?
+554. Have you previously applied to this company?
+555. Are you currently interviewing with this company?
+556. Do you have any financial interests that may create a conflict?
+557. Are you a founder/co-founder of another company?
+558. Do you operate a side business?
+559. Are you currently employed elsewhere?
+
+========================
+36. Previous Application
+========================
+560. Have you applied to our company before?
+561. When did you apply?
+562. Which position did you apply for?
+563. Did you interview with us before?
+564. What was the outcome?
+565. Have you previously worked for us?
+566. Were you referred by an employee?
+
+============
+37. Referral
+============
+567. How did you hear about this job?
+568. Were you referred by an employee?
+569. Employee name?
+570. Employee ID?
+571. Where did you find this job?
+572. LinkedIn?
+573. Company website?
+574. College placement cell?
+575. Job portal?
+576. Indeed?
+577. Naukri?
+578. Referral?
+579. Career fair?
+580. Social media?
+581. Other?
+
+=======================================
+38. Company-Specific Research Questions
+=======================================
+582. Why do you want to join our company?
+583. What do you know about our company?
+584. What do you know about our products?
+585. Which product do you like most?
+586. What would you improve about our product?
+587. Who are our competitors?
+588. What differentiates us from competitors?
+589. Which company value resonates with you?
+590. Why do you want to work in this industry?
+591. What excites you about our mission?
+592. What would you change about our website?
+593. What would you change about our product?
+594. How would you improve our product?
+595. What feature would you add?
+596. What would you build for us?
+597. Why should we choose you?
+
+===============================
+39. Product / Business Thinking
+===============================
+598. What product do you admire?
+599. How would you improve our product?
+600. What problem should we solve next?
+601. How would you prioritize features?
+602. Who is our target customer?
+603. What is our biggest business challenge?
+604. Who are our competitors?
+605. How would you measure product success?
+606. What metrics would you track?
+607. How would you increase user engagement?
+608. How would you reduce churn?
+609. How would you launch a new feature?
+
+=====================
+40. Startup Questions
+=====================
+610. Why do you want to work at a startup?
+611. Are you comfortable with ambiguity?
+612. Are you comfortable wearing multiple hats?
+613. Are you comfortable with rapidly changing requirements?
+614. Are you comfortable working long hours when necessary?
+615. Can you work independently?
+616. Can you build something from scratch?
+617. Have you worked in an early-stage environment?
+618. Have you ever launched a product?
+619. Are you comfortable with limited resources?
+
+===============
+41. Remote Work
+===============
+620. Do you have a reliable internet connection?
+621. Do you have a laptop?
+622. Do you have a suitable workspace?
+623. Are you comfortable working remotely?
+624. Are you comfortable attending virtual meetings?
+625. Are you comfortable collaborating asynchronously?
+626. What is your experience with remote work?
+627. What time zone are you in?
+628. Are you available during our working hours?
+
+========================
+42. Office / Hybrid Work
+========================
+629. Are you willing to work from office?
+630. Are you comfortable working five days a week from office?
+631. Are you comfortable relocating?
+632. Are you comfortable with hybrid work?
+633. How far are you from the office?
+634. Do you require relocation support?
+
+============================
+43. Shift / Timing Questions
+============================
+635. Are you comfortable with rotational shifts?
+636. Are you comfortable with night shifts?
+637. Are you comfortable working weekends?
+638. Are you comfortable working holidays?
+639. Are you comfortable with flexible hours?
+640. Are you comfortable with on-call work?
+641. Are you comfortable with overtime?
+
+======================
+44. Language Questions
+======================
+642. What languages do you speak?
+643. What is your English proficiency?
+644. What is your Hindi proficiency?
+645. What is your regional-language proficiency?
+646. Are you fluent in English?
+647. Can you communicate professionally in English?
+648. Do you have any language certifications?
+
+=========================
+45. Situational Questions
+=========================
+649. What would you do if you disagreed with your manager?
+650. What would you do if you missed a deadline?
+651. What would you do if your code failed in production?
+652. What would you do if a teammate wasn't contributing?
+653. What would you do if requirements changed suddenly?
+654. What would you do if you didn't know how to solve a problem?
+655. What would you do if you received conflicting instructions?
+656. What would you do if you discovered a critical bug?
+657. What would you do if you made a mistake?
+658. What would you do if you had three urgent tasks?
+659. What would you do if your manager rejected your idea?
+660. What would you do if a customer complained?
+
+===============================
+46. Application Essay Questions
+===============================
+661. Tell us about yourself.
+662. Introduce yourself.
+663. Why should we hire you?
+664. Why are you interested in this opportunity?
+665. Why are you interested in our company?
+666. Describe your most significant achievement.
+667. Describe a challenging experience.
+668. Describe a failure.
+669. Describe a leadership experience.
+670. Describe a teamwork experience.
+671. Describe a technical project.
+672. Describe a problem you solved.
+673. Describe a time you demonstrated ownership.
+674. Describe a time you demonstrated innovation.
+675. Describe a time you demonstrated leadership.
+676. Describe a time you learned something difficult.
+677. Describe a time you dealt with ambiguity.
+678. Describe a time you handled conflict.
+679. Describe your career goals?
+680. What motivates you?
+681. What makes you unique?
+
+=================================
+47. Internship-Specific Questions
+=================================
+682. Why do you want this internship?
+683. Why this company?
+684. What do you want to learn from this internship?
+685. What can you contribute?
+686. What are your career goals?
+687. What is your availability?
+688. How many hours can you work?
+689. Can you work full-time?
+690. Can you work for the entire internship?
+691. Are you available for the required duration?
+692. Are you looking for a PPO?
+693. Are you interested in full-time conversion?
+694. Do you have another internship?
+695. Do you have another offer?
+696. Can you relocate?
+697. Are you comfortable with unpaid/paid internship?
+698. What stipend do you expect?
+
+==============================
+48. Fresher-Specific Questions
+==============================
+699. Do you have professional experience?
+700. Are you a fresher?
+701. When will you graduate?
+702. Why should we hire a fresher?
+703. What projects have you built?
+704. What have you learned outside college?
+705. What technical skills do you have?
+706. Have you completed internships?
+707. Have you participated in hackathons?
+708. Have you contributed to open source?
+709. What is your biggest achievement?
+710. What are your career goals?
+711. Are you willing to relocate?
+712. Are you available for full-time work?
+
+==========================
+49. Questions for Students
+==========================
+713. Are you currently enrolled?
+714. What is your expected graduation date?
+715. What is your current CGPA?
+716. What is your branch?
+717. What is your specialization?
+718. Do you have active backlogs?
+719. Are you available during the semester?
+720. Can you work full-time?
+721. Can you provide a No Objection Certificate?
+722. Does your college permit internships?
+723. Can you attend the office during the internship?
+724. Will your classes conflict with working hours?
+725. Are you available for the entire internship?
+
+==============================
+50. Employment Offer Questions
+==============================
+726. Do you accept the proposed salary?
+727. Are you willing to sign a bond?
+728. Are you willing to sign a service agreement?
+729. Are you willing to relocate?
+730. Are you willing to accept the joining location?
+731. Are you willing to work the required hours?
+732. Are you willing to complete the probation period?
+733. Are you willing to comply with company policies?
+734. Are you willing to provide required documents?
+
+==============
+51. References
+==============
+735. Do you have professional references?
+736. Reference name?
+737. Reference designation?
+738. Reference company?
+739. Reference email?
+740. Reference phone?
+741. How do you know this person?
+742. How long have you known them?
+743. Can we contact this person?
+
+===============================
+52. Final Declaration Questions
+===============================
+744. Is all information provided accurate?
+745. Do you certify that the information is correct?
+746. Do you agree to the privacy policy?
+747. Do you agree to the company's terms?
+748. Do you consent to data processing?
+749. Do you consent to background verification?
+750. Do you agree to receive recruitment communications?
+751. Do you agree to future job opportunities?
+752. Do you agree to the company's applicant privacy notice?
+
+======================
+53. Knockout Questions
+======================
+753. Do you meet the minimum educational requirement?
+754. Do you have the required degree?
+755. Do you have the required experience?
+756. Do you have the required technical skills?
+757. Are you legally authorized to work?
+758. Will you require sponsorship?
+759. Are you willing to relocate?
+760. Are you willing to work from office?
+761. Are you available for the required duration?
+762. Can you start by the required date?
+763. Are you willing to work the required shift?
+764. Do you meet the minimum CGPA?
+765. Do you have any active backlogs?
+766. Do you meet the graduation-year requirement?
+767. Are you willing to sign the required agreement?
+768. Are you willing to undergo background verification?
+
+=============================================
+54. Questions Companies Ask About Your Resume
+=============================================
+769. Is everything on your resume accurate?
+770. Which project are you most proud of?
+771. Which technology are you strongest in?
+772. Which technology are you weakest in?
+773. Why did you choose this technology?
+774. Why did you change technologies?
+775. Why is there a gap in your resume?
+776. Why did you leave your previous company?
+777. Why did you switch fields?
+778. Why is your CGPA low?
+779. Why are your academic scores inconsistent?
+780. Why don't you have work experience?
+781. Why do you have so many projects?
+782. Which project did you personally build?
+783. Is your GitHub code original?
+784. Is this project deployed?
+785. How many users does it have?
+
+========================
+55. Unexpected Questions
+========================
+786. What is your dream company?
+787. What is your dream job?
+788. What motivates you?
+789. What makes you angry?
+790. What makes you excited?
+791. What is your biggest failure?
+792. What is the biggest risk you've taken?
+793. What is something you've built from scratch?
+794. What is something you learned recently?
+795. What are you currently learning?
+796. What technology would you like to learn?
+797. Who inspires you?
+798. Who is your role model?
+799. What book have you read recently?
+800. What are your hobbies?
+801. What do you do outside work?
+802. What is your favorite technology?
+803. What technology do you dislike?
+804. What is one unpopular opinion you have?
+805. What would you do if you weren't in your current field?

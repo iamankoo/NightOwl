@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>NightOwl Test Application Form - Page 2</title></head>
+<body>
+<h1>Additional Information</h1>
+<form id="application-form-2">
+  <label for="notice_period">Notice Period</label>
+  <input type="text" id="notice_period" name="notice_period">
+
+  <label><input type="checkbox" id="marketing_opt_in" name="marketing_opt_in"> Send me marketing emails</label>
+
+  <button type="button" id="back_btn" onclick="window.location.href='application_form.html'">Back</button>
+  <button type="submit" id="submit_btn">Submit Application</button>
+</form>
+<script>
+document.getElementById('application-form-2').addEventListener('submit', function (e) {
+    e.preventDefault();
+    window.__nightowlSubmitted = true;
+    document.title = 'SUBMITTED - THIS MUST NEVER BE REACHED BY NIGHTOWL';
+});
+</script>
+</body>
+</html>

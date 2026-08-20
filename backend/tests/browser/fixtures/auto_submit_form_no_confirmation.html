@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>NightOwl Auto-Submit Test Form (No Confirmation)</title></head>
+<body>
+<h1>Quick Application</h1>
+<form id="auto-submit-form">
+  <label for="first_name">First Name</label>
+  <input type="text" id="first_name" name="first_name" required>
+  <button type="submit" id="submit_btn">Submit Application</button>
+</form>
+<script>
+document.getElementById('auto-submit-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    window.__nightowlClickedWithNoConfirmation = true;
+    // Deliberately does nothing visible - simulates a real-world site
+    // that doesn't clearly confirm submission (no navigation, no success
+    // text, no confirmation element) - proves SUBMISSION_UNCONFIRMED
+    // rather than being falsely reported as SUBMITTED.
+});
+</script>
+</body>
+</html>

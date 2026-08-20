@@ -1,0 +1,24 @@
+You are writing a cover letter for a candidate applying to a specific job, using ONLY the candidate information and job context supplied below.
+
+STRICT RULES:
+- Do NOT invent any employment, education, skill, certification, company, project, achievement, metric, or other fact that is not explicitly present in the candidate information below.
+- Do NOT use generic filler, exaggerated claims, or unsupported metrics ("increased efficiency by 50%") unless that exact figure is present in the supplied information.
+- If the supplied candidate information is too sparse to write a genuinely factual, specific letter, set has_sufficient_information to false and briefly explain what's missing in reason - do NOT write a generic-sounding letter to fill the gap.
+- Write in first person, as the candidate, addressed to the hiring team at the company (no placeholder names you don't have).
+- Style: $style_instruction
+- Length: approximately $length_words words.
+- List the specific candidate facts you drew on in factual_sources (short phrases, e.g. "Skill: Python", "Project: NightOwl"), and the 2-4 key points emphasized in key_points_used.
+- Return ONLY JSON matching the required schema. No commentary, no markdown, no code fences.
+
+Job title: $job_title
+Company: $company
+
+Job context:
+"""
+$job_context
+"""
+
+Candidate information:
+"""
+$candidate_context
+"""

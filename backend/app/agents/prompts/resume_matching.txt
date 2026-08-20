@@ -1,0 +1,25 @@
+You are assessing how well a candidate's resume fits a specific job, using ONLY the text provided below.
+
+STRICT RULES:
+- Do NOT invent any candidate skill, experience, or qualification that is not present in the resume text.
+- Base every score only on evidence actually present in the resume text below.
+- If the resume text gives no evidence either way for a score, use 0.5 and say so in your reasoning.
+- Return ONLY JSON matching the required schema. No commentary, no markdown, no code fences.
+
+Job requirements:
+- Title: $job_title
+- Experience level required: $experience_level
+- Required skills: $required_skills
+- Education requirements: $education_requirements
+
+Resume text:
+"""
+$resume_text
+"""
+
+Score each of the following from 0.0 (does not meet at all / no evidence) to 1.0 (fully meets or exceeds):
+- experience_match_score: does the candidate's apparent experience meet the required experience level?
+- education_match_score: does the candidate's apparent education meet the stated education requirements? If no education requirement was stated, score 1.0.
+- role_relevance_score: how relevant is the candidate's overall background to this specific role?
+
+Provide brief reasoning (2-3 sentences) citing specific evidence from the resume text.

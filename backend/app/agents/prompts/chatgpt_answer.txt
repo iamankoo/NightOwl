@@ -1,0 +1,21 @@
+Job context:
+"""
+$job_context
+"""
+
+Application question:
+$question
+
+Verified candidate information:
+"""
+$candidate_context
+"""
+$form_context_block
+
+Rules:
+- Use only the supplied candidate information above.
+- Never invent experience, skills, achievements, metrics, education, employment, or work authorization.
+- If the supplied information is insufficient to answer factually and specifically, respond with exactly: INSUFFICIENT_INFORMATION
+- Write a professional job-application answer ($length_instruction).
+- Write in first person, as the candidate.
+- Return only the answer text - no preamble, no explanation, no markdown formatting, no quotation marks.

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>Apply - Acme Robotics</title></head>
+<body>
+<div id="gate">
+  <h1>Verify your email</h1>
+  <p>Please check your email for a verification code before continuing your application.</p>
+  <input type="text" id="gate-code" name="code" />
+  <button type="button" id="gate-continue">Continue</button>
+</div>
+<script>
+document.getElementById('gate-continue').addEventListener('click', function () {
+  document.title = 'Apply - Acme Robotics';
+  document.body.innerHTML = `
+    <script type="application/ld+json">
+    { "@context": "https://schema.org/", "@type": "JobPosting", "title": "Backend Engineer",
+      "description": "Acme Robotics is hiring a Backend Engineer to build APIs using Python and FastAPI.",
+      "hiringOrganization": { "@type": "Organization", "name": "Acme Robotics" },
+      "employmentType": "FULL_TIME" }
+    <\/script>
+    <h1>Apply for Backend Engineer</h1>
+    <form id="application-form" action="verification_success.html" method="get">
+      <label for="first_name">First Name</label>
+      <input type="text" id="first_name" name="first_name" required>
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+      <label for="resume_upload">Resume/CV</label>
+      <input type="file" id="resume_upload" name="resume_upload" accept=".pdf,.doc,.docx">
+      <button type="submit" id="submit_btn">Submit Application</button>
+    </form>
+  `;
+});
+</script>
+</body>
+</html>

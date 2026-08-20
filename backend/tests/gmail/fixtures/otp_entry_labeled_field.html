@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Verify your email</title></head>
+<body>
+<h1>Verify your email</h1>
+<p>Please check your email for a verification code and enter it below.</p>
+<form>
+  <label for="comments">Additional comments (optional)</label>
+  <input type="text" id="comments" name="comments" />
+
+  <label for="otp">Verification Code</label>
+  <input type="text" id="otp" name="otp" />
+
+  <button type="button" id="continue-btn">Continue</button>
+</form>
+<script>
+document.getElementById('continue-btn').addEventListener('click', function () {
+  document.body.innerHTML = '<h1>Verified</h1><p>Thanks - your email has been verified. Your application is now complete.</p>';
+});
+</script>
+</body>
+</html>

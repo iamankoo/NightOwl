@@ -1,0 +1,48 @@
+# Environment
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Local AI coding assistant config/instructions (never committed)
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+**/.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# App data (added in later phases: resumes, screenshots, exports)
+storage/
+*.db
+applications.csv
+
+# WhatsApp (Phase 6E) - Baileys session/auth state (keys, credentials, QR
+# pairing data) must NEVER be committed. Already covered by storage/
+# above (the default WHATSAPP_SESSION_DIR is backend/storage/whatsapp-session/)
+# but listed explicitly since this is security-sensitive.
+whatsapp-service/storage/
+whatsapp-session/
+**/whatsapp-session/

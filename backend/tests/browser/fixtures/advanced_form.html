@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head><title>NightOwl Advanced Controls Test Form</title></head>
+<body>
+<h1>Advanced Application Controls</h1>
+<form id="advanced-form">
+
+  <fieldset>
+    <legend>Checkboxes</legend>
+    <label><input type="checkbox" id="relocate_checkbox"> Are you willing to relocate?</label>
+    <label><input type="checkbox" id="remote_checkbox"> I am open to remote work</label>
+    <label><input type="checkbox" id="python_checkbox"> I have Python experience</label>
+    <label><input type="checkbox" id="certify_checkbox"> I certify that the information provided is accurate.</label>
+    <label><input type="checkbox" id="marketing_checkbox"> Send me promotional emails and special offers</label>
+    <label><input type="checkbox" id="license_checkbox"> Do you have a valid driver's license?</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Dates</legend>
+    <label for="start_date">Expected Start Date</label>
+    <input type="date" id="start_date" name="start_date">
+
+    <label for="start_datetime">When can you start? (date and time)</label>
+    <input type="datetime-local" id="start_datetime" name="start_datetime">
+
+    <label for="start_month">Available Month</label>
+    <input type="month" id="start_month" name="start_month">
+
+    <label for="preferred_time">Preferred interview time</label>
+    <input type="time" id="preferred_time" name="preferred_time">
+
+    <label for="random_date">Random Date Field</label>
+    <input type="date" id="random_date" name="random_date">
+  </fieldset>
+
+  <fieldset>
+    <legend>Custom dropdown</legend>
+    <label id="country_label">Country</label>
+    <div id="country_dropdown" role="combobox" aria-haspopup="listbox" aria-expanded="false"
+         aria-controls="country_listbox" aria-labelledby="country_label" tabindex="0"
+         onclick="toggleCountryDropdown()">
+      Select country
+    </div>
+    <ul id="country_listbox" role="listbox" style="display:none;">
+      <li role="option" onclick="selectCountry('United States')">United States</li>
+      <li role="option" onclick="selectCountry('India')">India</li>
+      <li role="option" onclick="selectCountry('United Kingdom')">United Kingdom</li>
+    </ul>
+  </fieldset>
+
+  <fieldset>
+    <legend>Autocomplete</legend>
+    <label for="city_autocomplete">City</label>
+    <input type="text" id="city_autocomplete" name="city_autocomplete" aria-autocomplete="list"
+           aria-controls="city_suggestions" oninput="filterCitySuggestions()">
+    <ul id="city_suggestions" role="listbox" style="display:none;"></ul>
+  </fieldset>
+
+  <button type="submit" id="submit_btn">Submit Application</button>
+</form>
+
+<script>
+const cities = ["New York", "New Delhi", "London", "Newark"];
+
+function toggleCountryDropdown() {
+    const listbox = document.getElementById('country_listbox');
+    const trigger = document.getElementById('country_dropdown');
+    const opening = listbox.style.display === 'none';
+    listbox.style.display = opening ? 'block' : 'none';
+    trigger.setAttribute('aria-expanded', opening ? 'true' : 'false');
+}
+
+function selectCountry(name) {
+    document.getElementById('country_dropdown').textContent = name;
+    document.getElementById('country_listbox').style.display = 'none';
+    document.getElementById('country_dropdown').setAttribute('aria-expanded', 'false');
+}
+
+function filterCitySuggestions() {
+    const input = document.getElementById('city_autocomplete');
+    const list = document.getElementById('city_suggestions');
+    const query = input.value.trim().toLowerCase();
+    list.innerHTML = '';
+    if (!query) {
+        list.style.display = 'none';
+        return;
+    }
+    const matches = cities.filter(c => c.toLowerCase().startsWith(query));
+    matches.forEach(city => {
+        const li = document.createElement('li');
+        li.setAttribute('role', 'option');
+        li.textContent = city;
+        li.onclick = () => {
+            input.value = city;
+            list.style.display = 'none';
+        };
+        list.appendChild(li);
+    });
+    list.style.display = matches.length ? 'block' : 'none';
+}
+</script>
+</body>
+</html>

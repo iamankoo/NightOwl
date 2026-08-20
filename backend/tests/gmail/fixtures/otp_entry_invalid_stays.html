@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Verify your email</title></head>
+<body>
+<h1>Verify your email</h1>
+<p>Enter the verification code we emailed you to continue.</p>
+<form>
+  <input type="text" name="code" />
+  <button type="button" id="continue-btn">Continue</button>
+</form>
+<script>
+document.getElementById('continue-btn').addEventListener('click', function () {
+  document.body.innerHTML = '<h1>Verify your email</h1><p>That code was incorrect. Please check your email for a verification code and try again.</p>';
+});
+</script>
+</body>
+</html>
